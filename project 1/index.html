@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DecodeLabs | Frontend Development Training</title>
+    
+    <!-- External CSS only - no inline styles -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <!-- Google Fonts (optional but allowed) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__brand">
+                <img 
+                    src="https://placehold.co/48x48/1a1a2e/ffffff?text=DL" 
+                    alt="DecodeLabs Logo" 
+                    class="header__logo"
+                    width="48"
+                    height="48"
+                />
+                <span class="header__name">Decode<span class="header__name--highlight">Labs</span></span>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#principles" class="nav__link">Principles</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+        <!-- === HERO SECTION === -->
+        <section class="hero" id="about">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">Batch 2026</span>
+                    <h1 class="hero__title">
+                        Frontend Development<br />
+                        <span class="hero__title--highlight">Industrial Training</span>
+                    </h1>
+                    <p class="hero__description">
+                        Build the digital foundation. Master semantic integrity, 
+                        visual architecture, and the engineering mindset that 
+                        powers the modern web.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#projects" class="button button--primary">View Projects</a>
+                        <a href="#principles" class="button button--secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <img 
+                        src="https://placehold.co/600x400/1a1a2e/ffffff?text=Frontend+Foundation" 
+                        alt="Frontend development illustration showing code and design" 
+                        class="hero__image"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <!-- === PROJECTS SECTION === -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Project 1</span>
+                    <h2 class="section__title">Static Webpage Design</h2>
+                    <p class="section__subtitle">
+                        Foundations of Visual Architecture &amp; Technical Integrity
+                    </p>
+                </div>
+
+                <!-- Grid layout for project cards -->
+                <div class="projects__grid">
+                    <article class="card card--feature">
+                        <div class="card__icon">📐</div>
+                        <h3 class="card__title">Information Architecture</h3>
+                        <p class="card__description">
+                            Organize content for findability. Define logical sitemaps 
+                            before writing a single line of code.
+                        </p>
+                    </article>
+
+                    <article class="card card--feature">
+                        <div class="card__icon">🎨</div>
+                        <h3 class="card__title">Semantic HTML</h3>
+                        <p class="card__description">
+                            Use tags that describe content explicitly to browsers 
+                            and assistive technologies. One <code>&lt;h1&gt;</code> per page.
+                        </p>
+                    </article>
+
+                    <article class="card card--feature">
+                        <div class="card__icon">🧩</div>
+                        <h3 class="card__title">CSS Engineering</h3>
+                        <p class="card__description">
+                            Separation of concerns. External styles only. DRY principle 
+                            with BEM methodology for modular styling.
+                        </p>
+                    </article>
+
+                    <article class="card card--feature">
+                        <div class="card__icon">📱</div>
+                        <h3 class="card__title">Layout Systems</h3>
+                        <p class="card__description">
+                            Grid for macro page structure. Flexbox for micro component 
+                            alignment. The right tool for every job.
+                        </p>
+                    </article>
+
+                    <article class="card card--feature">
+                        <div class="card__icon">⚡</div>
+                        <h3 class="card__title">Asset Optimization</h3>
+                        <p class="card__description">
+                            AVIF/WebP formats with explicit dimensions to prevent 
+                            Cumulative Layout Shift (CLS).
+                        </p>
+                    </article>
+
+                    <article class="card card--feature">
+                        <div class="card__icon">✅</div>
+                        <h3 class="card__title">Quality Gate</h3>
+                        <p class="card__description">
+                            W3C Validator &amp; Lighthouse Audit. Code does not ship 
+                            until it passes inspection.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- === PRINCIPLES SECTION === -->
+        <section class="principles" id="principles">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Engineering Mindset</span>
+                    <h2 class="section__title">The IPO Model</h2>
+                    <p class="section__subtitle">
+                        Input → Process → Output. Debug by isolating the stage.
+                    </p>
+                </div>
+
+                <!-- Flexbox for micro components -->
+                <div class="principles__flow">
+                    <div class="principle principle--input">
+                        <span class="principle__label">INPUT</span>
+                        <p class="principle__text">Images, Icons, Text</p>
+                    </div>
+                    <div class="principle__arrow">→</div>
+                    <div class="principle principle--process">
+                        <span class="principle__label">PROCESS</span>
+                        <p class="principle__text">Box Model, Logic</p>
+                    </div>
+                    <div class="principle__arrow">→</div>
+                    <div class="principle principle--output">
+                        <span class="principle__label">OUTPUT</span>
+                        <p class="principle__text">Pixel-Perfect Render</p>
+                    </div>
+                </div>
+
+                <div class="principles__mandate">
+                    <blockquote class="mandate">
+                        “Build it well, for the frontend is the only part of 
+                        the system the world will ever see.”
+                    </blockquote>
+                    <cite class="mandate__source">— DecodeLabs | Engineering Foundations</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- === A11Y SECTION === -->
+        <section class="accessibility">
+            <div class="container">
+                <div class="accessibility__content">
+                    <div class="accessibility__text">
+                        <span class="section__tag">A11Y</span>
+                        <h2 class="section__title">Accessibility Standards</h2>
+                        <p class="section__subtitle">
+                            Non-negotiable. The web must be perceivable by 
+                            all users and assistive technologies.
+                        </p>
+                        <ul class="accessibility__list">
+                            <li class="accessibility__item">✓ Semantic HTML for screen readers</li>
+                            <li class="accessibility__item">✓ Proper ARIA landmarks</li>
+                            <li class="accessibility__item">✓ Sufficient color contrast</li>
+                            <li class="accessibility__item">✓ Keyboard navigable</li>
+                            <li class="accessibility__item">✓ Alt text on all images</li>
+                        </ul>
+                    </div>
+                    <div class="accessibility__visual">
+                        <img 
+                            src="https://placehold.co/400x300/1a1a2e/ffffff?text=♿+A11Y" 
+                            alt="Accessibility icon representing inclusive design for all users" 
+                            class="accessibility__image"
+                            width="400"
+                            height="300"
+                            loading="lazy"
+                        />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CHECKLIST SECTION === -->
+        <section class="checklist">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Requirements</span>
+                    <h2 class="section__title">Project Checklist</h2>
+                </div>
+
+                <div class="checklist__grid">
+                    <div class="checklist__item">
+                        <span class="checklist__icon">🗺️</span>
+                        <div class="checklist__info">
+                            <h4 class="checklist__name">Information Architecture</h4>
+                            <p class="checklist__desc">Logical sitemap defined first</p>
+                        </div>
+                    </div>
+                    <div class="checklist__item">
+                        <span class="checklist__icon">🏷️</span>
+                        <div class="checklist__info">
+                            <h4 class="checklist__name">Semantic HTML</h4>
+                            <p class="checklist__desc">&lt;header&gt;, &lt;main&gt;, &lt;footer&gt;. One &lt;h1&gt;</p>
+                        </div>
+                    </div>
+                    <div class="checklist__item">
+                        <span class="checklist__icon">🎨</span>
+                        <div class="checklist__info">
+                            <h4 class="checklist__name">CSS Engineering</h4>
+                            <p class="checklist__desc">External files. DRY. No IDs for styling</p>
+                        </div>
+                    </div>
+                    <div class="checklist__item">
+                        <span class="checklist__icon">📐</span>
+                        <div class="checklist__info">
+                            <h4 class="checklist__name">Layout</h4>
+                            <p class="checklist__desc">Grid for macro, Flexbox for micro</p>
+                        </div>
+                    </div>
+                    <div class="checklist__item">
+                        <span class="checklist__icon">🖼️</span>
+                        <div class="checklist__info">
+                            <h4 class="checklist__name">Assets</h4>
+                            <p class="checklist__desc">AVIF/WebP with explicit dimensions</p>
+                        </div>
+                    </div>
+                    <div class="checklist__item">
+                        <span class="checklist__icon">🔍</span>
+                        <div class="checklist__info">
+                            <h4 class="checklist__name">Validation</h4>
+                            <p class="checklist__desc">Pass W3C Validator &amp; Lighthouse Audit</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CONTACT / FOOTER === -->
+        <footer class="footer" id="contact">
+            <div class="container footer__container">
+                <div class="footer__brand">
+                    <img 
+                        src="https://placehold.co/40x40/1a1a2e/ffffff?text=DL" 
+                        alt="DecodeLabs Logo" 
+                        class="footer__logo"
+                        width="40"
+                        height="40"
+                    />
+                    <span class="footer__name">Decode<span class="footer__name--highlight">Labs</span></span>
+                </div>
+
+                <div class="footer__grid">
+                    <div class="footer__contact">
+                        <h4 class="footer__heading">Contact</h4>
+                        <p class="footer__text">+91 89330 06408</p>
+                        <p class="footer__text">
+                            <a href="mailto:decodelabs.tech@gmail.com" class="footer__link">
+                                decodelabs.tech@gmail.com
+                            </a>
+                        </p>
+                        <p class="footer__text">Greater Lucknow, India</p>
+                    </div>
+
+                    <div class="footer__links">
+                        <h4 class="footer__heading">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li class="footer__list-item">
+                                <a href="#about" class="footer__link">About</a>
+                            </li>
+                            <li class="footer__list-item">
+                                <a href="#projects" class="footer__link">Projects</a>
+                            </li>
+                            <li class="footer__list-item">
+                                <a href="#principles" class="footer__link">Principles</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__social">
+                        <h4 class="footer__heading">Follow Us</h4>
+                        <div class="footer__social-icons">
+                            <a href="#" class="footer__social-link" aria-label="GitHub">🐙</a>
+                            <a href="#" class="footer__social-link" aria-label="LinkedIn">🔗</a>
+                            <a href="#" class="footer__social-link" aria-label="Twitter">🐦</a>
+                            <a href="#" class="footer__social-link" aria-label="YouTube">▶️</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copyright">
+                        &copy; 2026 DecodeLabs. Built with semantic integrity.
+                    </p>
+                    <p class="footer__tagline">
+                        Engineering Foundations
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DecodeLabs | Interactive Web Elements</title>
+    
+    <link rel="stylesheet" href="styles.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__brand">
+                <img 
+                    src="https://placehold.co/44x44/1a1a2e/ffffff?text=DL" 
+                    alt="DecodeLabs Logo" 
+                    class="header__logo"
+                    width="44"
+                    height="44"
+                />
+                <span class="header__name">Decode<span class="header__name--highlight">Labs</span></span>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#interactions" class="nav__link">Interactions</a></li>
+                    <li class="nav__item"><a href="#showcase" class="nav__link">Showcase</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- Dark Mode Toggle - JavaScript Hook -->
+            <button class="theme-toggle js-theme-toggle" aria-label="Toggle dark mode">
+                <span class="theme-toggle__icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== MAIN ===== -->
+    <main>
+        <!-- === HERO === -->
+        <section class="hero" id="home">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">Project 3</span>
+                    <h1 class="hero__title">
+                        Interactive <br />
+                        <span class="hero__title--highlight">Web Elements</span>
+                    </h1>
+                    <p class="hero__description">
+                        Engineering the client-side nervous system. HTML is the 
+                        bones, CSS is the skin, and JavaScript brings it all to life.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#interactions" class="button button--primary">Explore Interactions</a>
+                        <button class="button button--secondary js-hero-cta">Try Me!</button>
+                    </div>
+                    <!-- Dynamic feedback area -->
+                    <div class="hero__feedback js-feedback is-hidden">
+                        <p class="hero__feedback-text js-feedback-text"></p>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <img 
+                        src="https://placehold.co/600x450/1a1a2e/ffffff?text=JavaScript+%E2%9A%A1" 
+                        alt="JavaScript illustration showing interactivity" 
+                        class="hero__image"
+                        width="600"
+                        height="450"
+                        loading="lazy"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <!-- === INTERACTIONS SECTION === -->
+        <section class="interactions" id="interactions">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">IPO Loop</span>
+                    <h2 class="section__title">Sensory <span class="section__title--highlight">Receptors</span></h2>
+                    <p class="section__subtitle">
+                        Every interaction follows the Input → Process → Output cycle. 
+                        Click, toggle, type, and watch the DOM respond.
+                    </p>
+                </div>
+
+                <div class="interactions__grid">
+                    <!-- === Counter === -->
+                    <article class="interaction-card">
+                        <div class="interaction-card__header">
+                            <span class="interaction-card__icon">🔢</span>
+                            <h3 class="interaction-card__title">Counter</h3>
+                        </div>
+                        <p class="interaction-card__desc">
+                            Click to increment. State is stored in a JavaScript variable.
+                        </p>
+                        <div class="interaction-card__body">
+                            <div class="counter__display js-counter-display">0</div>
+                            <div class="counter__controls">
+                                <button class="button button--secondary js-counter-decrement">−</button>
+                                <button class="button button--primary js-counter-increment">+</button>
+                                <button class="button js-counter-reset">↺</button>
+                            </div>
+                        </div>
+                        <div class="interaction-card__meta">
+                            <code>let count = 0;</code>
+                        </div>
+                    </article>
+
+                    <!-- === Toggle === -->
+                    <article class="interaction-card">
+                        <div class="interaction-card__header">
+                            <span class="interaction-card__icon">💡</span>
+                            <h3 class="interaction-card__title">Toggle</h3>
+                        </div>
+                        <p class="interaction-card__desc">
+                            Toggle a visual state with <code>classList.toggle()</code>.
+                        </p>
+                        <div class="interaction-card__body">
+                            <div class="toggle__display js-toggle-display">
+                                <div class="toggle__light js-toggle-light is-off"></div>
+                                <span class="toggle__label js-toggle-label">OFF</span>
+                            </div>
+                            <button class="button button--primary js-toggle-button">Toggle Light</button>
+                        </div>
+                        <div class="interaction-card__meta">
+                            <code>classList.toggle('is-on')</code>
+                        </div>
+                    </article>
+
+                    <!-- === Dynamic List === -->
+                    <article class="interaction-card">
+                        <div class="interaction-card__header">
+                            <span class="interaction-card__icon">📋</span>
+                            <h3 class="interaction-card__title">Dynamic List</h3>
+                        </div>
+                        <p class="interaction-card__desc">
+                            Add items with <code>createElement()</code> and <code>appendChild()</code>.
+                        </p>
+                        <div class="interaction-card__body">
+                            <div class="list__controls">
+                                <input type="text" class="list__input js-list-input" placeholder="Add an item..." />
+                                <button class="button button--primary js-list-add">Add</button>
+                            </div>
+                            <ul class="list__items js-list-items">
+                                <li class="list__item">Click "Add" to create new items</li>
+                            </ul>
+                            <button class="button js-list-clear">Clear All</button>
+                        </div>
+                        <div class="interaction-card__meta">
+                            <code>document.createElement('li')</code>
+                        </div>
+                    </article>
+
+                    <!-- === Theme Preview === -->
+                    <article class="interaction-card interaction-card--featured">
+                        <div class="interaction-card__header">
+                            <span class="interaction-card__icon">🎨</span>
+                            <h3 class="interaction-card__title">Theme Preview</h3>
+                        </div>
+                        <p class="interaction-card__desc">
+                            Click a color to change the theme. Uses <code>localStorage</code> to persist.
+                        </p>
+                        <div class="interaction-card__body">
+                            <div class="theme-preview js-theme-preview">
+                                <div class="theme-preview__sample js-theme-sample"></div>
+                                <div class="theme-preview__colors">
+                                    <button class="theme-preview__color js-theme-color" data-color="#e94560" style="background:#e94560" aria-label="Red theme"></button>
+                                    <button class="theme-preview__color js-theme-color" data-color="#4a9eff" style="background:#4a9eff" aria-label="Blue theme"></button>
+                                    <button class="theme-preview__color js-theme-color" data-color="#34d399" style="background:#34d399" aria-label="Green theme"></button>
+                                    <button class="theme-preview__color js-theme-color" data-color="#fbbf24" style="background:#fbbf24" aria-label="Yellow theme"></button>
+                                    <button class="theme-preview__color js-theme-color" data-color="#a78bfa" style="background:#a78bfa" aria-label="Purple theme"></button>
+                                </div>
+                            </div>
+                            <p class="theme-preview__status js-theme-status">Current: <span class="theme-preview__status-value js-theme-status-value">Default</span></p>
+                        </div>
+                        <div class="interaction-card__meta">
+                            <code>localStorage.setItem('theme', color)</code>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SHOWCASE: IPO VISUALIZATION === -->
+        <section class="showcase" id="showcase">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">The Nervous System</span>
+                    <h2 class="section__title">Input → Process → <span class="section__title--highlight">Output</span></h2>
+                    <p class="section__subtitle">
+                        Watch the IPO loop in action. Every interaction flows through 
+                        this universal pattern.
+                    </p>
+                </div>
+
+                <div class="showcase__flow">
+                    <div class="flow-step flow-step--input">
+                        <span class="flow-step__number">1</span>
+                        <span class="flow-step__label">INPUT</span>
+                        <p class="flow-step__desc">User clicks, types, or triggers an event</p>
+                        <div class="flow-step__example js-flow-input">⬅️ Click anywhere</div>
+                    </div>
+                    <div class="flow-step__arrow">→</div>
+                    <div class="flow-step flow-step--process">
+                        <span class="flow-step__number">2</span>
+                        <span class="flow-step__label">PROCESS</span>
+                        <p class="flow-step__desc">JavaScript evaluates state and logic</p>
+                        <div class="flow-step__example js-flow-process">⏳ Waiting...</div>
+                    </div>
+                    <div class="flow-step__arrow">→</div>
+                    <div class="flow-step flow-step--output">
+                        <span class="flow-step__number">3</span>
+                        <span class="flow-step__label">OUTPUT</span>
+                        <p class="flow-step__desc">DOM mutates to show the result</p>
+                        <div class="flow-step__example js-flow-output">📦 Ready</div>
+                    </div>
+                </div>
+
+                <!-- Live IPO Counter -->
+                <div class="showcase__live">
+                    <p class="showcase__live-label">Live IPO Counter:</p>
+                    <div class="showcase__live-display">
+                        <span class="showcase__live-number js-ipo-counter">0</span>
+                        <button class="button button--primary js-ipo-trigger">Trigger IPO</button>
+                        <button class="button js-ipo-reset">Reset</button>
+                    </div>
+                    <p class="showcase__live-log js-ipo-log">System ready. Click to start the loop.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CONTACT / FOOTER === -->
+        <footer class="footer" id="contact">
+            <div class="container footer__container">
+                <div class="footer__brand">
+                    <img 
+                        src="https://placehold.co/40x40/1a1a2e/ffffff?text=DL" 
+                        alt="DecodeLabs Logo" 
+                        class="footer__logo"
+                        width="40"
+                        height="40"
+                    />
+                    <span class="footer__name">Decode<span class="footer__name--highlight">Labs</span></span>
+                </div>
+
+                <div class="footer__grid">
+                    <div class="footer__contact">
+                        <h4 class="footer__heading">Contact</h4>
+                        <p class="footer__text">+91 89330 06408</p>
+                        <p class="footer__text">
+                            <a href="mailto:decodelabs.tech@gmail.com" class="footer__link">
+                                decodelabs.tech@gmail.com
+                            </a>
+                        </p>
+                        <p class="footer__text">Greater Lucknow, India</p>
+                    </div>
+
+                    <div class="footer__links">
+                        <h4 class="footer__heading">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li class="footer__list-item"><a href="#home" class="footer__link">Home</a></li>
+                            <li class="footer__list-item"><a href="#interactions" class="footer__link">Interactions</a></li>
+                            <li class="footer__list-item"><a href="#showcase" class="footer__link">Showcase</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__social">
+                        <h4 class="footer__heading">Follow Us</h4>
+                        <div class="footer__social-icons">
+                            <a href="#" class="footer__social-link" aria-label="GitHub">🐙</a>
+                            <a href="#" class="footer__social-link" aria-label="LinkedIn">🔗</a>
+                            <a href="#" class="footer__social-link" aria-label="Twitter">🐦</a>
+                            <a href="#" class="footer__social-link" aria-label="YouTube">▶️</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copyright">
+                        &copy; 2026 DecodeLabs. Engineered with JavaScript.
+                    </p>
+                    <p class="footer__tagline">
+                        Interactive Web Elements • Batch 2026
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DecodeLabs | Responsive Web Layout</title>
+    
+    <!-- External CSS only -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER WITH POPOVER NAV ===== -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__brand">
+                <img 
+                    src="https://placehold.co/44x44/1a1a2e/ffffff?text=DL" 
+                    alt="DecodeLabs Logo" 
+                    class="header__logo"
+                    width="44"
+                    height="44"
+                />
+                <span class="header__name">Decode<span class="header__name--highlight">Labs</span></span>
+            </div>
+
+            <!-- Popover API Navigation (Modern approach) -->
+            <button 
+                class="nav__toggle" 
+                popovertarget="nav-popover"
+                aria-label="Toggle navigation menu"
+            >
+                <span class="nav__toggle-icon"></span>
+                <span class="nav__toggle-icon"></span>
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <nav id="nav-popover" popover class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#features" class="nav__link">Features</a></li>
+                    <li class="nav__item"><a href="#showcase" class="nav__link">Showcase</a></li>
+                    <li class="nav__item"><a href="#principles" class="nav__link">Principles</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+        <!-- === HOME / HERO SECTION === -->
+        <section class="hero" id="home">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">Project 2</span>
+                    <h1 class="hero__title">
+                        The Art of <br />
+                        <span class="hero__title--highlight">Fluidity</span>
+                    </h1>
+                    <p class="hero__description">
+                        Building responsive architectures from the content out. 
+                        Content is like water — it flows, adapts, and fills 
+                        any container perfectly.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#showcase" class="button button--primary">View Showcase</a>
+                        <a href="#principles" class="button button--secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <img 
+                        src="https://placehold.co/600x450/1a1a2e/ffffff?text=Responsive+Design" 
+                        alt="Responsive design illustration showing multiple device sizes" 
+                        class="hero__image"
+                        width="600"
+                        height="450"
+                        loading="lazy"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <!-- === FEATURES SECTION === -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Fluid Architecture</span>
+                    <h2 class="section__title">Responsive <span class="section__title--highlight">Foundations</span></h2>
+                    <p class="section__subtitle">
+                        Master the tools that make your design flow seamlessly 
+                        across every screen size.
+                    </p>
+                </div>
+
+                <div class="features__grid">
+                    <article class="feature feature--mobile-first">
+                        <div class="feature__icon">📱</div>
+                        <h3 class="feature__title">Mobile-First Strategy</h3>
+                        <p class="feature__description">
+                            Design for the smallest screen first, then layer on 
+                            enhancements for larger viewports. Content drives 
+                            the experience.
+                        </p>
+                    </article>
+
+                    <article class="feature feature--flexbox">
+                        <div class="feature__icon">🧩</div>
+                        <h3 class="feature__title">Flexbox Specialist</h3>
+                        <p class="feature__description">
+                            One-dimensional alignment master. Perfect for 
+                            navigation bars, card rows, and component-level 
+                            spacing.
+                        </p>
+                    </article>
+
+                    <article class="feature feature--grid">
+                        <div class="feature__icon">📐</div>
+                        <h3 class="feature__title">Grid Architect</h3>
+                        <p class="feature__description">
+                            Two-dimensional layout powerhouse. Build complex 
+                            page structures with rows and columns that adapt 
+                            gracefully.
+                        </p>
+                    </article>
+
+                    <article class="feature feature--typography">
+                        <div class="feature__icon">✒️</div>
+                        <h3 class="feature__title">Fluid Typography</h3>
+                        <p class="feature__description">
+                            Using <code>clamp()</code> for responsive text that 
+                            scales smoothly between minimum and maximum sizes 
+                            without breakpoints.
+                        </p>
+                    </article>
+
+                    <article class="feature feature--popover">
+                        <div class="feature__icon">📋</div>
+                        <h3 class="feature__title">Popover API</h3>
+                        <p class="feature__description">
+                            Native HTML popover for navigation menus. No 
+                            JavaScript required for accessible, responsive 
+                            toggles.
+                        </p>
+                    </article>
+
+                    <article class="feature feature--accessibility">
+                        <div class="feature__icon">♿</div>
+                        <h3 class="feature__title">Accessibility First</h3>
+                        <p class="feature__description">
+                            Non-negotiable standards. Touch targets of at least 
+                            44px for thumbs, proper ARIA, and keyboard 
+                            navigation.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SHOWCASE SECTION === -->
+        <section class="showcase" id="showcase">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Grid + Flexbox</span>
+                    <h2 class="section__title">Architectural <span class="section__title--highlight">Harmony</span></h2>
+                    <p class="section__subtitle">
+                        Grid for macro structure, Flexbox for micro components — 
+                        working together in perfect balance.
+                    </p>
+                </div>
+
+                <!-- Grid layout for showcase cards -->
+                <div class="showcase__grid">
+                    <div class="showcase__card showcase__card--large">
+                        <div class="showcase__card-content">
+                            <span class="showcase__card-tag">Grid</span>
+                            <h3 class="showcase__card-title">Page Structure</h3>
+                            <p class="showcase__card-desc">
+                                Two-dimensional layout control. Define rows and 
+                                columns that adapt to any viewport.
+                            </p>
+                            <div class="showcase__card-meta">
+                                <span>📐 Columns: 1→2→3</span>
+                                <span>📏 Gap: fluid</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="showcase__card showcase__card--medium">
+                        <div class="showcase__card-content">
+                            <span class="showcase__card-tag">Flexbox</span>
+                            <h3 class="showcase__card-title">Component Alignment</h3>
+                            <p class="showcase__card-desc">
+                                One-dimensional magic for navigation, cards, 
+                                and button groups.
+                            </p>
+                            <div class="showcase__card-meta">
+                                <span>🧩 Direction: row/column</span>
+                                <span>📏 Justify: space-between</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="showcase__card showcase__card--small">
+                        <div class="showcase__card-content">
+                            <span class="showcase__card-tag">Typography</span>
+                            <h3 class="showcase__card-title">Fluid Text</h3>
+                            <p class="showcase__card-desc">
+                                <code>clamp(1rem, 2.5vw, 2rem)</code> — text 
+                                that breathes with the viewport.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="showcase__card showcase__card--small">
+                        <div class="showcase__card-content">
+                            <span class="showcase__card-tag">Popover</span>
+                            <h3 class="showcase__card-title">Native Menu</h3>
+                            <p class="showcase__card-desc">
+                                HTML popover API for accessible, JS-free 
+                                responsive navigation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="showcase__card showcase__card--medium">
+                        <div class="showcase__card-content">
+                            <span class="showcase__card-tag">Touch</span>
+                            <h3 class="showcase__card-title">Thumb-Friendly</h3>
+                            <p class="showcase__card-desc">
+                                Minimum 44px touch targets. Designed for 
+                                thumbs, not just mice.
+                            </p>
+                            <div class="showcase__card-meta">
+                                <span>👍 Touch: ≥44px</span>
+                                <span>🖱️ Precision: responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === PRINCIPLES SECTION === -->
+        <section class="principles" id="principles">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Breakpoints</span>
+                    <h2 class="section__title">Bridges, Not <span class="section__title--highlight">Fences</span></h2>
+                    <p class="section__subtitle">
+                        Breakpoints are transition points, not rigid barriers. 
+                        Design for the content, not just the device.
+                    </p>
+                </div>
+
+                <div class="principles__grid">
+                    <div class="principle__breakpoint">
+                        <div class="principle__breakpoint-visual principle__breakpoint-visual--mobile">
+                            <span class="principle__breakpoint-label">Mobile</span>
+                            <span class="principle__breakpoint-size">≤ 480px</span>
+                            <div class="principle__breakpoint-bar"></div>
+                            <p class="principle__breakpoint-desc">Single column, stacked content</p>
+                        </div>
+                    </div>
+
+                    <div class="principle__breakpoint">
+                        <div class="principle__breakpoint-visual principle__breakpoint-visual--tablet">
+                            <span class="principle__breakpoint-label">Tablet</span>
+                            <span class="principle__breakpoint-size">481–768px</span>
+                            <div class="principle__breakpoint-bar"></div>
+                            <p class="principle__breakpoint-desc">Two columns, refined spacing</p>
+                        </div>
+                    </div>
+
+                    <div class="principle__breakpoint">
+                        <div class="principle__breakpoint-visual principle__breakpoint-visual--desktop">
+                            <span class="principle__breakpoint-label">Desktop</span>
+                            <span class="principle__breakpoint-size">≥ 769px</span>
+                            <div class="principle__breakpoint-bar"></div>
+                            <p class="principle__breakpoint-desc">Multi-column, full layout</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Container Queries - Future Proofing -->
+                <div class="principles__future">
+                    <div class="future__card">
+                        <span class="future__badge">🚀 Future-Proof</span>
+                        <h3 class="future__title">Beyond the Viewport</h3>
+                        <p class="future__desc">
+                            <strong>Container Queries</strong> — style elements 
+                            based on their parent container size, not just the 
+                            viewport. "Coding for the device that hasn't been 
+                            invented yet."
+                        </p>
+                        <div class="future__example">
+                            <code>@container (min-width: 400px) { ... }</code>
+                        </div>
+                        <div class="future__resources">
+                            <span>📚 MDN Web Docs</span>
+                            <span>🎨 CSS-Tricks</span>
+                            <span>🔧 CanIUse.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CONTACT / FOOTER === -->
+        <footer class="footer" id="contact">
+            <div class="container footer__container">
+                <div class="footer__brand">
+                    <img 
+                        src="https://placehold.co/40x40/1a1a2e/ffffff?text=DL" 
+                        alt="DecodeLabs Logo" 
+                        class="footer__logo"
+                        width="40"
+                        height="40"
+                    />
+                    <span class="footer__name">Decode<span class="footer__name--highlight">Labs</span></span>
+                </div>
+
+                <div class="footer__grid">
+                    <div class="footer__contact">
+                        <h4 class="footer__heading">Contact</h4>
+                        <p class="footer__text">+91 89330 06408</p>
+                        <p class="footer__text">
+                            <a href="mailto:decodelabs.tech@gmail.com" class="footer__link">
+                                decodelabs.tech@gmail.com
+                            </a>
+                        </p>
+                        <p class="footer__text">Greater Lucknow, India</p>
+                    </div>
+
+                    <div class="footer__links">
+                        <h4 class="footer__heading">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li class="footer__list-item"><a href="#home" class="footer__link">Home</a></li>
+                            <li class="footer__list-item"><a href="#features" class="footer__link">Features</a></li>
+                            <li class="footer__list-item"><a href="#showcase" class="footer__link">Showcase</a></li>
+                            <li class="footer__list-item"><a href="#principles" class="footer__link">Principles</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__social">
+                        <h4 class="footer__heading">Follow Us</h4>
+                        <div class="footer__social-icons">
+                            <a href="#" class="footer__social-link" aria-label="GitHub">🐙</a>
+                            <a href="#" class="footer__social-link" aria-label="LinkedIn">🔗</a>
+                            <a href="#" class="footer__social-link" aria-label="Twitter">🐦</a>
+                            <a href="#" class="footer__social-link" aria-label="YouTube">▶️</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copyright">
+                        &copy; 2026 DecodeLabs. Built with fluidity and intention.
+                    </p>
+                    <p class="footer__tagline">
+                        Responsive Web Layout • Batch 2026
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>

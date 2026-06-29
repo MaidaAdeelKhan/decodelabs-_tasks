@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DecodeLabs | Form Design & Validation</title>
+    
+    <link rel="stylesheet" href="styles.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__brand">
+                <img 
+                    src="https://placehold.co/44x44/1a1a2e/ffffff?text=DL" 
+                    alt="DecodeLabs Logo" 
+                    class="header__logo"
+                    width="44"
+                    height="44"
+                />
+                <span class="header__name">Decode<span class="header__name--highlight">Labs</span></span>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#form" class="nav__link">Form</a></li>
+                    <li class="nav__item"><a href="#validation" class="nav__link">Validation</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN ===== -->
+    <main>
+        <!-- === HERO === -->
+        <section class="hero" id="form">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">Project 4 • Optional Mastery</span>
+                    <h1 class="hero__title">
+                        Form Design &amp; <br />
+                        <span class="hero__title--highlight">Validation</span>
+                    </h1>
+                    <p class="hero__description">
+                        Engineering the Architecture of Trust. Secure user input, 
+                        guide interactions, and validate data with precision.
+                    </p>
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">3</span>
+                            <span class="hero__stat-label">IPO Stages</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">5</span>
+                            <span class="hero__stat-label">Validation Rules</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">100%</span>
+                            <span class="hero__stat-label">Accessible</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__form-preview">
+                        <div class="hero__form-preview-header">
+                            <span class="hero__form-preview-dot"></span>
+                            <span class="hero__form-preview-dot"></span>
+                            <span class="hero__form-preview-dot"></span>
+                        </div>
+                        <div class="hero__form-preview-body">
+                            <div class="hero__form-preview-field"></div>
+                            <div class="hero__form-preview-field"></div>
+                            <div class="hero__form-preview-field hero__form-preview-field--short"></div>
+                            <div class="hero__form-preview-button"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === FORM SECTION === -->
+        <section class="form-section" id="validation">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">IPO Pipeline</span>
+                    <h2 class="section__title">The <span class="section__title--highlight">Validation</span> Engine</h2>
+                    <p class="section__subtitle">
+                        Input → Process → Output. Every field is inspected, validated, 
+                        and guided with precision.
+                    </p>
+                </div>
+
+                <div class="form__wrapper">
+                    <!-- ===== THE FORM ===== -->
+                    <form class="form" id="signup-form" novalidate aria-label="Sign up form">
+                        <!-- === Full Name === -->
+                        <div class="form__group">
+                            <label for="fullname" class="form__label">
+                                Full Name <span class="form__required" aria-hidden="true">*</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="fullname" 
+                                class="form__input js-form-input" 
+                                placeholder="John Doe"
+                                required
+                                aria-required="true"
+                                aria-describedby="fullname-error"
+                                autocomplete="name"
+                            />
+                            <div class="form__error" id="fullname-error" role="alert"></div>
+                            <div class="form__hint">Enter your full name (at least 2 characters)</div>
+                        </div>
+
+                        <!-- === Email === -->
+                        <div class="form__group">
+                            <label for="email" class="form__label">
+                                Email Address <span class="form__required" aria-hidden="true">*</span>
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                class="form__input js-form-input" 
+                                placeholder="you@example.com"
+                                required
+                                aria-required="true"
+                                aria-describedby="email-error"
+                                autocomplete="email"
+                            />
+                            <div class="form__error" id="email-error" role="alert"></div>
+                            <div class="form__hint">Enter a valid email address (e.g., name@domain.com)</div>
+                        </div>
+
+                        <!-- === Password === -->
+                        <div class="form__group">
+                            <label for="password" class="form__label">
+                                Password <span class="form__required" aria-hidden="true">*</span>
+                            </label>
+                            <div class="form__password-wrapper">
+                                <input 
+                                    type="password" 
+                                    id="password" 
+                                    class="form__input js-form-input js-password-input" 
+                                    placeholder="••••••••"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="password-error password-requirements"
+                                    autocomplete="new-password"
+                                />
+                                <button 
+                                    type="button" 
+                                    class="form__password-toggle js-password-toggle" 
+                                    aria-label="Toggle password visibility"
+                                    tabindex="0"
+                                >
+                                    <span class="form__password-toggle-icon">👁️</span>
+                                </button>
+                            </div>
+                            <div class="form__error" id="password-error" role="alert"></div>
+                            <div class="form__requirements" id="password-requirements" role="status">
+                                <span class="form__requirement js-req-upper">⬜ Uppercase letter</span>
+                                <span class="form__requirement js-req-lower">⬜ Lowercase letter</span>
+                                <span class="form__requirement js-req-digit">⬜ Number</span>
+                                <span class="form__requirement js-req-special">⬜ Special character</span>
+                                <span class="form__requirement js-req-length">⬜ 8+ characters</span>
+                            </div>
+                        </div>
+
+                        <!-- === Confirm Password === -->
+                        <div class="form__group">
+                            <label for="confirm-password" class="form__label">
+                                Confirm Password <span class="form__required" aria-hidden="true">*</span>
+                            </label>
+                            <input 
+                                type="password" 
+                                id="confirm-password" 
+                                class="form__input js-form-input js-confirm-input" 
+                                placeholder="••••••••"
+                                required
+                                aria-required="true"
+                                aria-describedby="confirm-error"
+                                autocomplete="new-password"
+                            />
+                            <div class="form__error" id="confirm-error" role="alert"></div>
+                        </div>
+
+                        <!-- === Phone (Optional) === -->
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Phone Number <span class="form__optional">(Optional)</span></label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                class="form__input js-form-input" 
+                                placeholder="+1 (555) 000-0000"
+                                aria-describedby="phone-error"
+                                autocomplete="tel"
+                            />
+                            <div class="form__error" id="phone-error" role="alert"></div>
+                            <div class="form__hint">Format: +1 (555) 000-0000 (optional)</div>
+                        </div>
+
+                        <!-- === Terms === -->
+                        <div class="form__group form__group--checkbox">
+                            <label class="form__checkbox-label">
+                                <input 
+                                    type="checkbox" 
+                                    id="terms" 
+                                    class="form__checkbox js-form-checkbox" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="terms-error"
+                                />
+                                <span class="form__checkbox-text">
+                                    I agree to the <a href="#" class="form__link">Terms of Service</a> and 
+                                    <a href="#" class="form__link">Privacy Policy</a>
+                                    <span class="form__required" aria-hidden="true">*</span>
+                                </span>
+                            </label>
+                            <div class="form__error" id="terms-error" role="alert"></div>
+                        </div>
+
+                        <!-- === Submit === -->
+                        <div class="form__actions">
+                            <button type="submit" class="button button--primary button--large form__submit">
+                                <span class="form__submit-text">Create Account</span>
+                                <span class="form__submit-loader js-submit-loader" aria-hidden="true"></span>
+                            </button>
+                            <button type="reset" class="button button--secondary form__reset">Clear All</button>
+                        </div>
+
+                        <!-- === Form Status === -->
+                        <div class="form__status js-form-status" role="status" aria-live="polite"></div>
+                    </form>
+
+                    <!-- === VALIDATION VISUALIZATION === -->
+                    <div class="form__validation-visual">
+                        <h3 class="form__visual-title">🔍 Validation Pipeline</h3>
+                        <div class="form__visual-flow">
+                            <div class="form__visual-step form__visual-step--input">
+                                <span class="form__visual-number">1</span>
+                                <span class="form__visual-label">INPUT</span>
+                                <p class="form__visual-desc">Data enters the form</p>
+                                <div class="form__visual-status js-visual-input">⏳ Waiting</div>
+                            </div>
+                            <div class="form__visual-arrow">→</div>
+                            <div class="form__visual-step form__visual-step--process">
+                                <span class="form__visual-number">2</span>
+                                <span class="form__visual-label">PROCESS</span>
+                                <p class="form__visual-desc">Regex &amp; logic gates</p>
+                                <div class="form__visual-status js-visual-process">⏳ Waiting</div>
+                            </div>
+                            <div class="form__visual-arrow">→</div>
+                            <div class="form__visual-step form__visual-step--output">
+                                <span class="form__visual-number">3</span>
+                                <span class="form__visual-label">OUTPUT</span>
+                                <p class="form__visual-desc">Feedback &amp; dispatch</p>
+                                <div class="form__visual-status js-visual-output">⏳ Waiting</div>
+                            </div>
+                        </div>
+                        <div class="form__visual-log js-visual-log">
+                            <span class="form__visual-log-label">📋 System Log:</span>
+                            <span class="form__visual-log-message">Awaiting user input...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === REGEX SHOWCASE === -->
+        <section class="regex-showcase">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Pattern Matching</span>
+                    <h2 class="section__title">The <span class="section__title--highlight">Regex</span> Inspector</h2>
+                    <p class="section__subtitle">
+                        Advanced mathematical pattern matching ensures data integrity 
+                        at the gate.
+                    </p>
+                </div>
+
+                <div class="regex__grid">
+                    <div class="regex__card">
+                        <h4 class="regex__card-title">🔐 Password Policy</h4>
+                        <div class="regex__pattern">
+                            <code>/^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$/</code>
+                        </div>
+                        <ul class="regex__rules">
+                            <li class="regex__rule regex__rule--pass">✓ At least one uppercase letter</li>
+                            <li class="regex__rule regex__rule--pass">✓ At least one lowercase letter</li>
+                            <li class="regex__rule regex__rule--pass">✓ At least one number</li>
+                            <li class="regex__rule regex__rule--pass">✓ At least one special character</li>
+                            <li class="regex__rule regex__rule--pass">✓ Minimum 8 characters</li>
+                        </ul>
+                    </div>
+
+                    <div class="regex__card">
+                        <h4 class="regex__card-title">📧 Email Validation</h4>
+                        <div class="regex__pattern">
+                            <code>/^[^\s@]+@[^\s@]+\.[^\s@]+$/</code>
+                        </div>
+                        <ul class="regex__rules">
+                            <li class="regex__rule regex__rule--pass">✓ Text before @ symbol</li>
+                            <li class="regex__rule regex__rule--pass">✓ @ symbol present</li>
+                            <li class="regex__rule regex__rule--pass">✓ Domain with dot</li>
+                            <li class="regex__rule regex__rule--warn">⚠️ No space characters</li>
+                        </ul>
+                        <p class="regex__note">
+                            <strong>Note:</strong> Syntax validation confirms format. 
+                            Server-side verification confirms existence.
+                        </p>
+                    </div>
+
+                    <div class="regex__card">
+                        <h4 class="regex__card-title">📱 Phone Number</h4>
+                        <div class="regex__pattern">
+                            <code>/^\+?[1-9]\d{1,14}$/</code>
+                        </div>
+                        <ul class="regex__rules">
+                            <li class="regex__rule regex__rule--pass">✓ Optional leading +</li>
+                            <li class="regex__rule regex__rule--pass">✓ Country code (1-9)</li>
+                            <li class="regex__rule regex__rule--pass">✓ 1-14 digits total</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CONTACT / FOOTER === -->
+        <footer class="footer" id="contact">
+            <div class="container footer__container">
+                <div class="footer__brand">
+                    <img 
+                        src="https://placehold.co/40x40/1a1a2e/ffffff?text=DL" 
+                        alt="DecodeLabs Logo" 
+                        class="footer__logo"
+                        width="40"
+                        height="40"
+                    />
+                    <span class="footer__name">Decode<span class="footer__name--highlight">Labs</span></span>
+                </div>
+
+                <div class="footer__grid">
+                    <div class="footer__contact">
+                        <h4 class="footer__heading">Contact</h4>
+                        <p class="footer__text">+91 89330 06408</p>
+                        <p class="footer__text">
+                            <a href="mailto:decodelabs.tech@gmail.com" class="footer__link">
+                                decodelabs.tech@gmail.com
+                            </a>
+                        </p>
+                        <p class="footer__text">Greater Lucknow, India</p>
+                    </div>
+
+                    <div class="footer__links">
+                        <h4 class="footer__heading">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li class="footer__list-item"><a href="#form" class="footer__link">Form</a></li>
+                            <li class="footer__list-item"><a href="#validation" class="footer__link">Validation</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__social">
+                        <h4 class="footer__heading">Follow Us</h4>
+                        <div class="footer__social-icons">
+                            <a href="#" class="footer__social-link" aria-label="GitHub">🐙</a>
+                            <a href="#" class="footer__social-link" aria-label="LinkedIn">🔗</a>
+                            <a href="#" class="footer__social-link" aria-label="Twitter">🐦</a>
+                            <a href="#" class="footer__social-link" aria-label="YouTube">▶️</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copyright">
+                        &copy; 2026 DecodeLabs. Engineering the Architecture of Trust.
+                    </p>
+                    <p class="footer__tagline">
+                        Form Design &amp; Validation • Batch 2026
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+</body>
+</html>
